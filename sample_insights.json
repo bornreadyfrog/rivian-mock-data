@@ -1,0 +1,72 @@
+[
+  {
+    "user_id": "R2-46A44D4E",
+    "archetype": "practical_user",
+    "overall_score": 51.1,
+    "insights": [],
+    "recommendations": []
+  },
+  {
+    "user_id": "R2-8853195E",
+    "archetype": "tech_enthusiast",
+    "overall_score": 45.3,
+    "insights": [],
+    "recommendations": []
+  },
+  {
+    "user_id": "R2-F8267781",
+    "archetype": "practical_user",
+    "overall_score": 42.9,
+    "insights": [],
+    "recommendations": []
+  },
+  {
+    "user_id": "R2-3B722AED",
+    "archetype": "cautious_adopter",
+    "overall_score": 38.9,
+    "insights": [],
+    "recommendations": []
+  },
+  {
+    "user_id": "R2-D215CEB2",
+    "archetype": "cautious_adopter",
+    "overall_score": 43.8,
+    "insights": [],
+    "recommendations": []
+  },
+  {
+    "user_id": "R2-D269DFB8",
+    "archetype": "weekend_driver",
+    "overall_score": 42.5,
+    "insights": [],
+    "recommendations": []
+  },
+  {
+    "user_id": "R2-69EE344F",
+    "archetype": "cautious_adopter",
+    "overall_score": 34.2,
+    "insights": [],
+    "recommendations": []
+  },
+  {
+    "user_id": "R2-D0525C35",
+    "archetype": "practical_user",
+    "overall_score": 52.4,
+    "insights": [],
+    "recommendations": []
+  },
+  {
+    "user_id": "R2-30DE23C4",
+    "archetype": "daily_commuter",
+    "overall_score": 51.2,
+    "insights": [],
+    "recommendations": []
+  },
+  {
+    "user_id": "R2-481A139A",
+    "archetype": "tech_enthusiast",
+    "overall_score": 60.2,
+    "insights": [],
+    "recommendations": []
+  }
+]
